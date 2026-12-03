@@ -123,10 +123,10 @@ button {
     text-align: center;
 }
 .cards {
-    max-width: 996px;
-    max-height: 481px;
+    width: 996px;
+    height: 481px;
     border: 1px solid black;
-    margin: 20px 150px 0px 150px;
+    margin: 20px auto;
     padding: 20px;
     border: 1px solid hsl(232deg 0% 100%);
     background: #F2DFCE;
