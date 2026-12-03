@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*, *:before, *:after {
+   box-sizing: border-box;
+}
+img {
+    max-width: 100%;
+}
+h1, h2, h3 {
+    font-family: chivo;
+}
+p {
+    font-family: Tinos;
+    line-height: 1.5;
+}
+.branding, nav {
+    background-color: #3F4588;
+    align-content: center;
+    display: flex;
+    gap: 50px;
+    padding-left: 20px;
+    align-items: center;
+}
+header {
+    color: white;
+}
+nav {
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    gap: 35px;
+    color: #FFF;
+    font-family: Tinos;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: auto;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    text-transform: uppercase;
+}
+a {
+    color: #FFF;
+    font-family: Tinos;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: auto;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    /* text-underline-position: from-font; */
+    text-transform: uppercase;
+}
+body {
+    background-color: #EFF3F6;
+    margin: auto;
+}
+.hero {
+    background-image: url("Baltzer-Meyer-4.jpg");
+    background-size: cover;
+    background-position: center center;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+}
+.call-to-action {
+    border-radius: 20px 0;
+    border: 2px solid #451308;
+    background: #FCA554;
+    display: flex;
+    width: 647px;
+    padding: 10px 30px 10px 30px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    font-family: tinos;
+    /* margin: 395px 316px 129px 317px; */
+}
+button {
+    display: flex;
+    height: 35px;
+    padding: 6px 20px 4px 20px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+    aspect-ratio: 70/19;
+    border-radius: 20px;
+    background: #F2DFCE;
+    color: #000;
+    text-align: center;
+    font-family: Tinos;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+.typo {
+    color: #3F4588;
+}
+.blue {
+    border-radius: 8px;
+    background: #3F4588;
+    box-shadow: 0 6px 4px 0 rgba(0, 0, 0, 0.25);
+    display: flex;
+    height: 40px;
+    padding: 1px 0;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    color: #FFF;
+    font-family: Chivo;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: 400;
+    line-height: normal;
+}
+.divider {
+    background: #A8ACD7;
+    padding: 25px;
+    text-align: center;
+}
+.cards {
+    max-width: 996px;
+    max-height: 481px;
+    border: 1px solid black;
+    margin: 20px 150px 0px 131px;
+    padding: 20px;
+    border: 1px solid hsl(232deg 0% 100%);
+    background: #F2DFCE;
+    border-radius: 35px;
+}
+.cards .all-card {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    align-self: stretch;
+    justify-content: center;
+    padding-bottom: 50px;
+}
+.card {
+    display: flex;
+    width: 263.555px;
+    padding: 19.795px 47.555px 15px 47px;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+    border: 3px solid #000;
+    background: rgba(255, 150, 54, 0.80);
+}
+.Blog .Events .About p, .Blog .Events .About h3 {
+    margin: 0;
+}
+.Blog .Events .About {
+    display: flex;
+    width: 263.555px;
+    height: 319.795px;
+    padding: 19.795px 47.555px 15px 47px;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    border: 3px solid #000;
+    background: rgba(255, 150, 54, 0.80);
+}
+.content {
+    margin: 58px 117px 0px 136px;
+}
+.images {
+    display: flex;
+    gap: 70px;
+}
+/* .members {
+    display: flex;
+    gap: 150px;
+    padding: 30px;
+} */
+.support {
+    background-color: #DBE5EA;
+    text-align: center;
+    /* align-items: center; */
+    justify-items: center;
+    padding: 20px;
+    margin: 50px 0px 50px 0px;
+}
+.links {
+    display: inline-flex;
+    align-items: center;
+    gap: 45px;
+}
+footer {
+    background-color: #486B7E;
+    color: white;
+    display: flex;
+    align-items: center;
+    margin: 20px 0px 0px 0px;
+    padding: 25px;
+    gap: 60px;
+}
